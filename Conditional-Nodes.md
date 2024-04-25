@@ -114,6 +114,10 @@ Splitter that advances to next socket after execution. Empty sockets are skipped
 Waits specific milliseconds before continuing execution of output nodes. Will not stop parent node's other child nodes from execution
 - **Wait milliseconds** - Wait time in milliseconds. Number of *[parameter]*
 
+## Cooldown
+Allows signal to pass only when specified amount of milliseconds has passed since the previous signal - otherwise drops the signal.
+- **Cooldown milliseconds** - Cooldown time in milliseconds. Number of *[parameter]*
+
 ## Message Box
 Message box for documentation within graphs.
 
