@@ -4,8 +4,12 @@
 - [VTuber Tech Tuesday Stream Archives](https://www.twitch.tv/suvidriel/videos?filter=highlights&sort=time)
 - [Kana Fuyuko VNyan Tutorials](https://www.youtube.com/playlist?list=PLrJyFSJmyJ9ddM6IVmPvXp8YlVRvr_2RM)
 
-# Community Resources
-There are many graphs made by community members to do many different things, like adding Live2D-style movement effects, poses for gamepads or drawing tablets, and more! Most of these are shared in Suvidriel's discord server.
+# Resource Browser
+VNyan has a built-in resource browser to help find assets made by the community. Assets in the browser will link to external websites where they are hosted, such as Ko-fi or Github.
+
+If you have a VNyan asset that you would like put in the resource browser, visit Suvidriel's  discord and make a post in the #vnyan-resource-submission channel.
+
+# Discord Server resources
 
 Most of these link directly to the relevant threads in Suvi's discord.
 
