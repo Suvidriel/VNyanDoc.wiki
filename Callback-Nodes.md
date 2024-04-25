@@ -1,9 +1,9 @@
 # Twitch Callbacks
 
 Twitch callbacks use the EventSub API and require authentication with Twitch. You must click Login Twitch in the UI and authenticate VNyan before these will work.
+
 ## Channel Points
 Triggers on Twitch Channel Point redeem. Make sure to first create a redeem in Twitch's channel points page.
-
 - **Redeem Name** - Case-sensitive name of the channel point redeem
 
 **Builtin Parameters**
@@ -16,6 +16,9 @@ Triggers on Twitch Channel Point redeem. Make sure to first create a redeem in T
 Triggers on bits received. Built-in parameter *[message]* contains amount of bits.
 - **Min Bits** - Minimum amount of bits to trigger
 - **Max Bits** - Maximum amount of bits to trigger
+- **Bits** - (number) - Number value of the bit amount
+- **Username** - (text) - Text value of the username donating the bits
+- **Message** - (text) - Text value of the chat message passed along with the bits 
 
 **Builtin Parameters**
 - *[message]* - Contains amount of bits
@@ -69,6 +72,7 @@ Triggers on every chat message
 
 ## Ad Break
 Triggered when an ad starts playing
+- **Seconds** - (number) - Number value of the length of the ad break in seconds
 
 **Builtin Parameters**
 - *\[message]* - Length of the ad break in seconds
@@ -134,6 +138,13 @@ Triggers on WebSocket Command. To use this node, you will need to activate the W
 **Note**
 
 If **Command Text** is empty, then the node will trigger on *all* WebSocket messages received. This makes it possible to read the *[message]* parameter, which can open up other uses of WebSockets besides single text commands.
+
+## API Message
+Triggers when VNyan's API receives POST-messages. VNyan's API listens to POST-messages sent to the address `http://localhost:8069`. Messages should follow a typical JSON format.
+- **Action** - Triggers when action specified in POST-message is the same as this
+- **Copy Payload to Dictionary** - Payload from the POST-message will be copied to a dictionary with this name
+- **Action** - (text) - Text value of the action specified in the POST-message
+- **JSON** - (text) - Text value containing the payload from the POST-message
 
 ## Hotkey
 Triggered by the press of a global hotkey.
