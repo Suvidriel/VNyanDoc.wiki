@@ -1,5 +1,15 @@
 ## VNyan Releases
 
+### v1.3.5
+- Added Resource Browser for finding VNyan assets
+- Added Cooldown-node
+- Added parameter support for Set Timer-node's name-field
+- Added parameter support for Blendshape Filter's name-field
+- Added Shadow Bias-slider to Directional Light-settings
+- Fixed Pendulum Import/Export to support all the new fields
+- Fixed Throwable Item spawn points to work with Avatar positions
+- Fixed node saving issues from Play Animation-node
+
 ### v1.3.4
 released March 17 2024
 - Added more precise shadows for builtin directional light
