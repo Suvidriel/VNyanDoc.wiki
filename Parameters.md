@@ -3,7 +3,7 @@ Parameters in VNyan are names that can be assigned values. These values can then
 
 VNyan supports both numeric and text parameters. Most nodes in the application work only with specific type of parameters so pay attention to what parameter type you're supposed to use.
 
-Most node input fields are able to take in parameters. For text fields (like parameter or blendshape names), use text parameters with angled brackets like this: `<parameter>`. You can also combine text strings with parameters within text fields (for example, if you wanted the id to be `object[parameter]`). For number fields, use number parameters with square brackets like this: `[parameter]`.
+Most node input fields are able to take in parameters. For text fields (like parameter or blendshape names), use text parameters with angled brackets like this: `<parameter>`. You can also combine text strings with parameters within text fields (for example, if you wanted the id to be "object25", where 25 is set by a parameter, you could use `object[parameter]`). For number fields, use number parameters with square brackets like this: `[parameter]`.
 
 ## Parameter Types
 ### Numeric Parameters
