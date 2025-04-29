@@ -19,5 +19,5 @@ Setting up VNyanNet Server requires basic knowledge on how to configure dedicate
 First step is to configure the VNyanNet.cfg file to set your server password. You can edit this file in for example notepad.
 
 Next you'll have to configure the firewall. VNyanNet requires the following 2 ports to operate:
-UDP 2456
-TCP 2457
+* UDP 2456
+* TCP 2457
