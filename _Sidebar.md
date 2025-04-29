@@ -95,6 +95,11 @@
 
 </summary>
 
+### [[Requirements|VNyanNet#requirements]]
+### [[How to use|VNyanNet#how-to-use]]
+### [[Interactions|VNyanNet#interactions]]
+### [[Setting up Server|VNyanNet#server-setup]]
+
 </details>
 
 ***
