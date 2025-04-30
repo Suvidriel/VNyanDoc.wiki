@@ -1,7 +1,7 @@
 VNyanNet is VNyan's collaboration feature. It utilizes a dedicated server system to allow easy connectivity for VTubers without the need to worry about vpn-tunnels or other difficult settings. Only the server needs to be configured. Due to not being peer-to-peer it also adds a layer of security for VTubers
 
 ### [[Requirements|VNyanNet#requirements]]
-VNyanNet requires the avatar models to be in VSFAvatar-format. This is because VSFAvatar files load much faster and don't suffer from majority of vrm-format's issues. They're also a much safer format to be used in a collaboration environment. In addition to that they support VNyan SDK components that extend the usability of VNyanNet.
+You're recommended to use VSFAvatar-format for your avatars when using VNyanNet. While VNyanNet does also support vrm0, it's not recommended for collabs. This is because VSFAvatar files load much faster and don't suffer from majority of vrm-format's issues. They're also a much safer format to be used in a collaboration environment. In addition to that they support VNyan SDK components that extend the usability of VNyanNet.
 
 ### [[How to use|VNyanNet#how-to-use]]
 Using VNyanNet is very easy. All you have to do is click the VNyanNet-button in VNyan. After this you'll need to enter the server details. If you're joining a collaboration then the host will give you the necessary server address, password and lobby details. Fill in those and also come up with a username to use during the collaboration. Once you've filled necessary information just click the Connect-button.
