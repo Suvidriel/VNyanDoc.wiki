@@ -1,6 +1,6 @@
 The VNyan SDK is used to turn your Unity projects into assets for VNyan. With the SDK, you can create props, worlds, plugins, and more. The VNyan SDK can also be used to convert VRM avatars to vsfavatar files. The VNyan SDK furthermore contains components needed for certain assets, and special components that give you additional control over your assets while using VNyan.
 
-You can find the VNyan SDK under downloads on our [[Itch page|https://suvidriel.itch.io/vnyan]]. Once downloaded and extracted, you can add the SDK to your unity project by importing the .unitypackage file. When using the VNyan SDK, it is recommended to work in Unity version: **[Unity 2020.3.48](https://unity.com/releases/editor/whats-new/2020.3.48)** with **[UniVRM 0.104](https://github.com/vrm-c/UniVRM/releases/tag/v0.104.0)**. Issues may arise when the VNyan SDK is used with other versions of Unity or uniVRM. 
+You can find the VNyan SDK under downloads on our [[Itch page|https://suvidriel.itch.io/vnyan]]. Once downloaded and extracted, you can add the SDK to your unity project by importing the .unitypackage file. When using the VNyan SDK, it is recommended to work in Unity version: **[Unity 2022.3.61](https://unity.com/releases/editor/whats-new/2022.3.61)** with **[UniVRM 0.104](https://github.com/vrm-c/UniVRM/releases/tag/v0.104.0)**. Issues may arise when the VNyan SDK is used with other versions of Unity or uniVRM. 
 
 ## Converting Custom Assets for VNyan
 ### [[Droppable Objects|VNyan-SDK#droppable-object]]
