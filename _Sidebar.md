@@ -108,6 +108,22 @@
 
 <summary>
 
+## [[Integrations]]
+
+</summary>
+
+### [[Crowd Control|Crowd-Control-Integration]]
+<!--- TODO
+### [[OBS|OBS-Integration]]
+-->
+</details>
+
+***
+
+<details>
+
+<summary>
+
 ## [[Plugins (WIP)|Plugins-(WIP)]]
 
 </summary>
