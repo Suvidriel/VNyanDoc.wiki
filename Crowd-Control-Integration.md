@@ -1,4 +1,4 @@
-# Announcing VNyan × Crowd Control! (WIP)
+# Announcing VNyan × Crowd Control!
 
 VNyan has proudly partnered with [Crowd Control](https://crowdcontrol.live) to make VTubing even more interactive!  This first-of-it's-kind partnership brings new ways to bridge the divide between the performer, the game, and the audience!
 
@@ -15,9 +15,13 @@ To be direct: VNyan users can now connect their Crowd Control account to allow t
     + [Effect Editor Form](#effect-editor-form)
     + [Using Custom Effect Nodes](#using-custom-effect-nodes)
     + [Managing Custom Effects in Crowd Control](#managing-custom-effects-in-crowd-control)
+<!--
   * [Example Content](#example-content)
     + [Game Effect Integration](#game-effect-integration)
     + [Custom Effect Integration](#custom-effect-integration)
+-->
+
+***
 
 ## Connecting to Crowd Control
 
@@ -57,12 +61,11 @@ Finding and copying a node for a game effect takes just a few clicks:
 
 ![3df7471bfc29375c26bc4137864e4239](https://github.com/user-attachments/assets/c3987552-b862-4cbb-9c22-2f83f627c0a8)
 
-![a39f7fb954e14d8cf86d994f6a2b8327](https://github.com/user-attachments/assets/a6a8119e-2835-41bf-a547-0aa94fb2e49b)
-
+![23c0d55ec7a16d5a4347e12c3a697ff8](https://github.com/user-attachments/assets/d3f2e762-0f9e-4eb9-be31-97b48651c2bb)
 
 ### Using Game Effect Nodes in VNyan
 
-Crowd Control Game Effect nodes are Callback Nodes that are activated on response to specific effect requests from a Crowd Control session.  These are configured according to the type of effect and specific elements of the effect itself:
+Crowd Control Game Effect nodes are Callback Nodes that are activated on response to specific effect requests from a Crowd Control session.  These are configured according to the type of effect and specific elements of the effect itself.
 
 Based on the effect type, you'll get some of these Output Sockets that trigger in response to effect requests:
 
@@ -86,32 +89,91 @@ Based on the effect's structure, you'll also get some of these Value Sockets tha
 
 ## Custom Crowd Control Effects
 
+When you're not playing a Crowd Control supported game, let the audience take control of your stream instead!  VNyan itself is a Crowd Control supported game, and provides ways for you to crate your own menu of custom effects to be offered to your viewers through Crowd Control.
 
+You determine the name, price, and configuration for the effect, viewers request these effects from the Crowd Control UI the same way they do with a supported game, and you use special Callback Nodes to respond to the effect requests through the Node Graph 
 
 ### Effects Menu Panel
 
-y
+Once you've connected VNyan to your Crowd Control account, you'll be provided with a new "Crowd Control" button in VNyan's sidebar.  This gives you access to the Crowd Control Menu Manager:
+
+<img width="682" height="543" alt="image" src="https://github.com/user-attachments/assets/23434175-65d1-42db-b53b-075c482d2b87" />
+
+The main view of this panel is a list of your currently-registered custom effects along with a few buttons to manage and maintain the integration:
+
+- Add, Edit, or Remove effects
+- Copy the node for an effect for use in the Node Graph
+- Import or Export your entire effect menu
+- Copy your Crowd Control Interact link or open it up in-browser
+- See your current Crowd Control session status, and start or stop your session
 
 ### Effect Editor Form
 
-y
+When you create or edit an effect, the view changes to the Effect Editor Form.  In here, you can configure all of the details related to how the effect is presented to viewers in Crowd Control:
+
+<img width="676" height="812" alt="image" src="https://github.com/user-attachments/assets/e5447591-a011-4d3b-9e79-954899b2651e" />
+
+Basic Details:
+- Unique ID used to identify the effect to nodes
+- Effect name as shown to users through the Crowd Control UI
+- The group/heading under which the effect will be organized
+- A short description of the effect to be shown to viewers
+
+Effect Configuration Details:
+- The default price for a viewer to request the effect
+- Whether or not viewers can select a quantity when requesting the effect, and minimum/maximum quantity values
+  - When an effect supports quantity, the price of the effect request is multiplied by the selected quantity
+- Whether or not the effect is a Timed Effect and has a duration, and the length of that duration.  Timed Effects are intended to make something happen for some fixed amount of time and then stop later.  They use a node with two output sockets to handle both the "Effect Started" and "Effect Stopped" conditions
+- Settings for default global cooldowns and per-user cooldowns to limit how frequently an effect can be requested
+
+Parameter Details:
+A list of the different parameters configured for the effect. These allow viewers to provide additional details with their effect request:
+- The ID used to identify the parameter when used in nodes
+- The name of the Parameter as displayed to viewers
+- The type of paramter.  Parameters can have either an Options type or a Color type
+  - Options: Allows a viewer to choose an item from a list of options.  Provides UI to configure ID and display name of each possible option.  Viewers are shown this as a list of buttons in the Crowd Control UI
+  - Color: Allows the viewer to choose an RGB color.  Viewers are shown this as a color picker in the Crowd Control UI 
+
+![48ea3676030a7d0721b42655a365d876](https://github.com/user-attachments/assets/3bf7151d-c858-4fbf-adfc-6bd5b98368d1)
 
 ### Using Custom Effect Nodes
 
-y
+Crowd Control Custom Effects use slightly different nodes than the Game Effects, given the dynamic nature of custom effects, which you can change or remove at any time.  This means that these nodes don't have unique structures for each effect, and instead have only two nodes:  One for Instant Effects, and another for Timed Effects.  For both node types, there is a text field to provide the ID of the custom effect to which it should respond.
+
+<img width="494" height="333" alt="image" src="https://github.com/user-attachments/assets/4545b6af-b0c1-4ee6-8f87-3c7d78cfb6bc" />
+
+The Instant Effect node provides these sockets:
+- Output Socket which triggers when the effect is activated
+- RequestID (text): a unique ID for the specific effect request from Crowd Control. This value has very niche use cases and you likely won't need to use it
+- Viewer Name (text): the display name of the viewer who requested the effect
+- Coin Cost (number): the amount of coins spent by the viewer in order to request the effect
+- Quantity (number): The quantity chosen by the user when requesting the effect. Only useful if your effect support quantity selection
+- Parameters (dictionary): A dictionary of the parameter values as determined by viewer selection.  The IDs of each parameter are the key for each entry, and the ID of the selected option (for Options-type parameters) or a hex color code (for Color-type parameters) is the value for each entry
+
+The Timed Effect node is very similar, but with a couple notable changes:
+- This node has two output sockets, one for when the effect starts and another for when the effect stops.  You must handle both conditions to ensure proper sync between VNyan and the actual current state of active effects.
+- This node has a Duration (number) value socket, which provides the duration of the effect in miliseconds
+
+The Effects Menu panel in VNyan provides a button for each effect to let you quickly copy the correct type of node for an effect, with the ID pre-filled.
+
+![c101e2026b15ea590f9823fea0a39c9c](https://github.com/user-attachments/assets/06b0aa5d-e307-45e0-9fba-f4557ad50323)
 
 ### Managing Custom Effects in Crowd Control
 
-y
+VNyan allows you to define effects along with their default values, but these values can also be customized further within the Crowd Control desktop app, just like effects for any supported game!  Temporarily adjust prices, cooldowns, durations, dynamic pricing settings and more on the fly!  See Crowd Control's documentation for details on this feature.
 
+![dab92288fe6347632776beaf30ef5173](https://github.com/user-attachments/assets/0e3d4ba4-c031-4562-9e5d-b0a0201ed97a)
+
+<!-- 
 ## Example Content
 
 (WIP)
 
 ### Game Effect Integration
 
-y
+(WIP)
 
 ### Custom Effect Integration
 
-y
+(WIP)
+-->
