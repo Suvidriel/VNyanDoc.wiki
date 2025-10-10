@@ -15,6 +15,9 @@ Alternatively, you can use a Video ID. This ID can also be found from the URL: `
 ### Kick
 To use the Kick integration, you need to specify your username in this menu, *after* which you can connect your Kick by clicking the login button in the top left of the VNyan app.
 
+### Crowd Control
+Use the Crowd Control integration to react to in-game effects through the node graph, or create your own custom effects to let viewers interact with your stream!  Full details can be found in the [[Crowd Control Integration]] page!
+
 ### Tiltify
 To enable the Tiltify integration, you will *first* need to log into your Tiltify account by clicking the button in the top left of the VNyan app. Once Tiltify is connected to VNyan, you can use this menu to select an active campaign. **Note:** VNyan will only respond to donations made to the selected active campaign. 
 
