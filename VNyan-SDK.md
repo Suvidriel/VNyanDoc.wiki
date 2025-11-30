@@ -3,9 +3,9 @@ The VNyan SDK is used to turn your Unity projects into assets for VNyan. With th
 You can find the VNyan SDK under downloads on our [[Itch page|https://suvidriel.itch.io/vnyan]]. Once downloaded and extracted, you can add the SDK to your unity project by importing the .unitypackage file. When using the VNyan SDK, it is recommended to work in Unity version: **[Unity 2022.3.62](https://unity.com/releases/editor/whats-new/2022.3.62)** with **[UniVRM 0.104](https://github.com/vrm-c/UniVRM/releases/tag/v0.104.0)**. Issues may arise when the VNyan SDK is used with other versions of Unity or uniVRM. 
 
 ## Installing VNyan SDK
-The easiest way to install VNyan SDK and all its prequisities is to first create an empty Unity 2022.3.62 project. After this, the first thing to do is to add VNyan SDK to the project. This should open up a dialog w here you can choose to install additional components. If you're working with avatar files then it's recommended to install the Avatar Tools. This will install correct version of uniVRM.
+The easiest way to install VNyan SDK and all its prequisities is to first create an empty Unity 2022.3.62 project. After this, the first thing to do is to add VNyan SDK to the project. This should open up a dialog in which you can choose to install additional components. If you're planning on working with avatar files then it's recommended to install the Avatar Tools. This will install the correct version of uniVRM for you.
 
-After this you can opt in to install the VSeeFace SDK stubs with VNyan SDK's dialog. This will install additional supported components for vsfavatar-format.
+After this you canto install the VSeeFace SDK stubs with VNyan SDK's dialog. This will install additional supported components for vsfavatar-format.
 
 ## Converting Custom Assets for VNyan
 ### [[Droppable Objects|VNyan-SDK#droppable-object]]
