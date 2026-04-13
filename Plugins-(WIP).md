@@ -28,7 +28,7 @@ The Project needs to be set to target .NET Standard 2.0.
 After this you have your project set up.
 
 ### Adding dependencies to project
-In order to use any part of Unity, it's necessary to add UnityEngine.dll to the project. This specific DLL needs to be added from Unity 2020.3.48f1. You can find it from the directory where Unity has installed your Unity Editors.
+In order to use any part of Unity, it's necessary to add UnityEngine.dll to the project. This specific DLL needs to be added from Unity 2022.3.62f2. You can find it from the directory where Unity has installed your Unity Editors.
 
 Simply right click on the Dependencies in your Visual Studio project and select "Add Project Reference". After this click the "Browse"-button and find the UnityEngine.dll. In my case this file was in Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\Data\Managed-folder
 
