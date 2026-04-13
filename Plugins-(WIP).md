@@ -15,7 +15,7 @@ To use custom unity scripts in your props, custom objects, worlds etc you'll nee
 
 **Requirements**
 - Visual Studio 2019
-- Unity 2020.3.48f1
+- Unity 2022.3.62f3
 - VNyan v1.2.1 or later
 
 ### Creating the C# Assembly Project
