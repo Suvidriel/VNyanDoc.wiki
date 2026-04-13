@@ -30,7 +30,7 @@ After this you have your project set up.
 ### Adding dependencies to project
 In order to use any part of Unity, it's necessary to add UnityEngine.dll to the project. This specific DLL needs to be added from Unity 2020.3.48f1. You can find it from the directory where Unity has installed your Unity Editors.
 
-Simply right click on the Dependencies in your Visual Studio project and select "Add Project Reference". After this click the "Browse"-button and find the UnityEngine.dll. In my case this file was in Program Files\Unity\Hub\Editor\2020.3.48f1\Editor\Data\Managed-folder
+Simply right click on the Dependencies in your Visual Studio project and select "Add Project Reference". After this click the "Browse"-button and find the UnityEngine.dll. In my case this file was in Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\Data\Managed-folder
 
 ### Create classes
 Now you're ready to code your Unity c# scripts as classes. Make sure that you use MonoBehaviour as the base class for all the classes that need to be added to GameObjects in Unity.
